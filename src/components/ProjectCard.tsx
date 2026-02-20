@@ -1,5 +1,6 @@
 import { useState } from "react";
 import PDFViewerModal from "./PDFViewerModal";
+import { ChevronDown, ChevronUp } from "lucide-react";
 
 interface ProjectCardProps {
   id: string;
@@ -21,6 +22,7 @@ const ProjectCard = ({
   pdfUrl,
 }: ProjectCardProps) => {
   const [showPDF, setShowPDF] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(false);
 
   const handleClick = () => {
     if (pdfUrl) {
@@ -28,10 +30,20 @@ const ProjectCard = ({
     }
   };
 
+  const toggleExpand = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setIsExpanded(!isExpanded);
+  };
+
+  const isLongDescription = description.length > 150;
+  const displayDescription = isExpanded || !isLongDescription
+    ? description
+    : `${description.substring(0, 150)}...`;
+
   return (
     <>
       <article
-        className="hover-lift focus-ring rounded-sm overflow-hidden cursor-pointer"
+        className="hover-lift focus-ring rounded-sm overflow-hidden cursor-pointer h-full flex flex-col"
         onClick={handleClick}
       >
         {/* Project Image */}
@@ -45,7 +57,7 @@ const ProjectCard = ({
         </div>
 
         {/* Project Info */}
-        <div className="p-6">
+        <div className="p-6 flex-grow flex flex-col">
           <div className="mb-2">
             <span className="text-sm font-medium text-accent-foreground bg-accent px-2 py-1 rounded">
               {type}
@@ -55,9 +67,27 @@ const ProjectCard = ({
             {title}
           </h3>
           <p className="text-sm text-muted-foreground mb-3">{location}</p>
-          <p className="text-body text-muted-foreground leading-relaxed">
-            {description}
-          </p>
+          <div className="mt-auto">
+            <p className="text-body text-muted-foreground leading-relaxed">
+              {displayDescription}
+            </p>
+            {isLongDescription && (
+              <button
+                onClick={toggleExpand}
+                className="mt-2 text-sm font-medium text-primary flex items-center hover:underline focus:outline-none"
+              >
+                {isExpanded ? (
+                  <>
+                    Read Less <ChevronUp className="ml-1 h-3 w-3" />
+                  </>
+                ) : (
+                  <>
+                    Read More <ChevronDown className="ml-1 h-3 w-3" />
+                  </>
+                )}
+              </button>
+            )}
+          </div>
         </div>
       </article>
 

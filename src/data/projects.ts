@@ -63,17 +63,18 @@ export interface Project {
 
 // Placeholder project data - to be replaced with actual content
 export const projects: Project[] = [
+  //1x
   {
     id: "proposed-building-site-plan",
-    title: "Proposed Building Development – Site Plan",
-    type: "Architectural Planning",
-    location: "Urban Residential Plot",
+    title: "Contemporary Private Residence",
+    type: "Residential Building",
+    location: "Lagos, Nigeria",
     image: dummy1,
     pdfUrl: onex,
     description:
-      "A detailed site planning proposal illustrating land use distribution, building footprint placement, and spatial organization within a defined plot boundary.",
+      "This project is a contemporary multi-level private residence designed to balance openness, privacy, and spatial fluidity within a compact urban plot. The house is organized vertically, with clearly defined private and semi-private zones, while maintaining strong visual and spatial connections across levels. The first floor accommodates the family's private functions, including the master bedroom and secondary bedrooms, each supported by en-suite bathrooms and walk-in closets. A central stair hall acts as the spatial spine of the house, ensuring efficient circulation while allowing natural light and ventilation to penetrate deep into the plan. Balconies are strategically positioned to extend interior spaces outward, reinforcing indoor-outdoor living and enhancing environmental comfort. The design prioritizes comfort, functionality, and spatial hierarchy, creating a refined living environment that responds to contemporary lifestyle needs.",
     concept:
-      "This drawing focuses on the overall site strategy for a proposed building development. The plan illustrates plot boundaries, setbacks, access points, and the precise positioning of the proposed building within the available land area. Key site metrics such as total land area, building coverage, and unused land percentage are clearly indicated, supporting planning approval and regulatory compliance. Hardscape and landscape zones are strategically allocated to ensure functional circulation, service access, and environmental balance. The site plan demonstrates efficient land utilization while maintaining adequate open space and adherence to zoning requirements.",
+      "The core concept of the project is based on vertical transparency, where stacked volumes are visually connected through voids, balconies, and double-height spaces. Rather than treating floors as isolated layers, the design encourages interaction between levels through controlled visual permeability. A strong vertical stone-clad element anchors the composition, acting as both a structural and symbolic core. This element contrasts with lighter horizontal planes, emphasizing balance between solidity and openness. Large glazed surfaces and recessed balconies frame views toward the exterior while maintaining privacy from the street. The architecture expresses a dialogue between solid and void, where heavy materials provide permanence and protection, while transparent surfaces allow light, air, and greenery to flow through the building.",
     images: [
       dummy1,
       "/placeholder.svg",
@@ -84,17 +85,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //2x
   {
     id: "proposed-building-architectural-layout",
-    title: "Proposed Building – Architectural Layout Drawings",
-    type: "Architectural Design",
-    location: "Urban Development Context",
+    title: "Modern Residential Building with Penthouse Level",
+    type: "Residential Building",
+    location: "Lagos, Nigeria",
     image: dummy2,
     pdfUrl: twox,
     description:
-      "Architectural layout drawings defining internal spatial organization and functional planning for the proposed building.",
+      "This project is a modern multi-storey residential building designed to accommodate family living within a vertically organized structure. The building rises over three floors, culminating in a penthouse level that serves as the primary social and leisure zone of the house. The lower and intermediate floors accommodate the main private functions, including five bedrooms distributed to ensure privacy, comfort, and efficient circulation. The spatial organization emphasizes clarity and hierarchy, with private zones clearly separated from shared family spaces. A defining feature of the house is the double-height living room, which acts as the spatial and visual heart of the residence. This volume enhances openness within the interior, allowing natural light to penetrate multiple levels and creating strong visual connections between floors. The topmost penthouse level is conceived as an elevated retreat, featuring a family lounge that opens directly onto a large terrace with a swimming pool. This level transforms the roof into an active living space, extending daily life outdoors and offering a sense of openness and exclusivity.",
     concept:
-      "This board presents the architectural layout strategy for the proposed building, focusing on internal space planning and functional zoning. The drawings communicate room distribution, wall arrangements, circulation paths, and spatial relationships between primary and secondary areas. Emphasis is placed on efficiency, usability, and clarity of movement throughout the building. The layouts are structured to support practical construction execution while ensuring spatial comfort and logical organization aligned with the overall site strategy.",
+      "The concept of the project is based on the idea of vertical living, where domestic functions are layered upward while maintaining strong spatial continuity. Instead of spreading horizontally, the house develops vertically, allowing each level to serve a distinct role within the overall domestic program. The double-height living space acts as a vertical connector, visually linking floors and reinforcing the sense of openness within the building. As one moves upward, the architecture gradually shifts from private, enclosed spaces toward more open and social areas, culminating in the penthouse level. The penthouse is conceived as an elevated outdoor living platform, where the family lounge, terrace, and swimming pool merge to create a relaxed, resort-like atmosphere within a dense residential context.",
     images: [
       dummy2,
       "/placeholder.svg",
@@ -105,17 +107,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //3x
   {
     id: "proposed-building-3d-view-1",
-    title: "Proposed Building – 3D Exterior Perspective",
-    type: "Architectural Visualization",
-    location: "Urban Residential Setting",
+    title: "Modern Residence on Narrow Plot",
+    type: "Residential Building",
+    location: "Lagos, Nigeria",
     image: dummy3,
     pdfUrl: threex,
     description:
-      "A three-dimensional exterior visualization illustrating the architectural form, massing, and material expression of the proposed building.",
+      "This residential project was designed for a relatively narrow plot, which challenged me to think creatively about spacing, natural light, and vertical organization. The building is a three-floor modern residence with expressive volumes, clean lines, and a bold yet functional arrangement of spaces. I contributed to the conceptual design, planning, modeling, and visualization. The project allowed me to explore expressive modern forms while working within real constraints client requirements, site limitations, and building regulation.",
     concept:
-      "This 3D perspective view communicates the architectural intent of the proposed building through massing, proportion, and façade articulation. The visualization highlights the relationship between solid and void, roof form, and overall building geometry. Material finishes, window placements, and vertical hierarchy are used to create a modern and coherent architectural identity. This view supports design presentation, client understanding, and planning authority review by translating technical drawings into a realistic spatial experience.",
+      "The core concept of the project is to transform spatial limitation into architectural opportunity. The narrow plot becomes a driver for vertical expression, where stacked volumes and articulated façades define the building's identity. Rather than compressing spaces, the design introduces vertical openness and visual layering to enhance the perception of scale and light. Each floor is carefully planned to serve a specific function, while maintaining continuity through circulation, proportion, and material consistency. The expressive massing reflects the internal organization of the house, allowing the architecture to communicate its spatial logic externally. Constraint is not concealed, but celebrated as a generator of form.",
     images: [
       dummy3,
       "/placeholder.svg",
@@ -126,17 +129,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //4x
   {
     id: "proposed-building-3d-view-2",
-    title: "Proposed Building – Approval 3D Visualization",
-    type: "Architectural Visualization",
-    location: "Developed Urban Plot",
+    title: "Semi-Detached Residential Building with Gable Roof",
+    type: "Residential Building",
+    location: "Nigeria",
     image: dummy1,
     pdfUrl: fourx,
     description:
-      "An architectural 3D view prepared for approval and presentation, emphasizing form clarity and overall building appearance.",
+      "This project is a semi-detached residential building designed in response to the climatic and cultural context of Nigeria. The design adopts a modern residential language while integrating a traditional gable roof form, ensuring environmental efficiency, durability, and familiarity within its setting. The building is organized to function as two independent residential units, each with clearly defined private and shared spaces. The semi-detached configuration allows efficient land use while maintaining privacy and individuality for each dwelling. Internal layouts are planned to encourage natural ventilation, daylight penetration, and comfortable family living. The gable roof plays a key architectural and environmental role, offering effective rainwater runoff and protection from intense solar exposure, while also reinforcing the building's residential character within the local context.",
     concept:
-      "This visualization is structured for regulatory and stakeholder approval, focusing on clear representation of the building’s final form. The perspective emphasizes scale, height, and external composition while maintaining simplicity and readability. Architectural elements such as balconies, openings, and rooflines are presented with proportional accuracy to support evaluation. The rendering complements technical drawings by providing a visual summary of the proposed development.",
+      "The concept is rooted in the idea of contextual modernism, where contemporary architectural expression is informed by climate, location, and local building practices. Rather than imposing a flat-roof typology, the design reinterprets the gable roof in a clean, modern manner suitable for Nigeria's tropical climate. The semi-detached form is treated as a single architectural composition, unified through material consistency and roof geometry, while allowing each unit to retain its own identity. The architecture balances modern lines and proportions with a roof form that responds directly to environmental conditions.",
     images: [
       dummy1,
       "/placeholder.svg",
@@ -147,17 +151,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //5x
   {
     id: "proposed-building-supporting-drawings",
-    title: "Proposed Building – Supporting Architectural Documentation",
-    type: "Architectural Documentation",
-    location: "Project Site",
+    title: "Container-Based Business Hub",
+    type: "Studio Project, Container Based Business Hub",
+    location: "Academic Studio",
     image: dummy2,
     pdfUrl: fivex,
     description:
-      "Supporting architectural documentation contributing to the overall design and approval package of the proposed building.",
+      "This studio project explores the design of a small-scale business hub located adjacent to the department building. The proposal is conceived as a flexible and functional workspace that supports entrepreneurial activity while remaining closely connected to the academic environment. The project makes strategic use of shipping containers as the primary wall and structural material, reinterpreting them as modular architectural elements rather than temporary structures. Containers are arranged to define workspaces, circulation paths, and shared zones, allowing the building to grow organically while maintaining spatial clarity. The overall design emphasizes proper space planning, efficient circulation, and adaptability, ensuring that each functional zone responds effectively to its intended use.",
     concept:
-      "This board forms part of the supplementary architectural documentation set, likely including additional views, notes, or construction-related information. It supports the primary drawings by reinforcing design intent, dimensional clarity, or approval requirements. While visual clarity is limited, the board plays a role in completing the comprehensive architectural submission necessary for project validation and execution.",
+      "The central concept of the project is based on modularity and adaptability. Shipping containers are treated as repeatable building blocks that can be stacked, shifted, and combined to create a variety of spatial conditions. Instead of rigid planning, the business hub is organized through a clear spatial hierarchy, where private workspaces, semi-public collaboration areas, and public interaction zones are carefully arranged. This modular approach allows flexibility for future expansion, reconfiguration, or reuse, making the project both sustainable and context-aware. The proximity to the department encourages interaction between students, startups, and professionals, reinforcing the building's role as a collaborative and entrepreneurial hub.",
     images: [
       dummy2,
       "/placeholder.svg",
@@ -168,17 +173,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //6x
   {
     id: "urban-residential-complex",
-    title: "Urban Residential Living Complex",
-    type: "Residential",
-    location: "Urban Neighborhood",
+    title: "Shopping Mall on Sloping Site",
+    type: "Academic Studio Project - Shopping Mall on Sloping Site",
+    location: "Academic Studio",
     image: dummy3,
     pdfUrl: sixx,
     description:
-      "A contemporary residential development designed to provide comfortable urban living through efficient spatial planning, modern aesthetics, and community-oriented amenities.",
+      "This academic studio project involved the design of a shopping mall on a complex and uneven site. The primary challenge was to integrate a large commercial program into a sloping terrain while maintaining clear circulation, accessibility, and a strong architectural presence. Rather than leveling the site, the design embraces the existing topography, allowing the building to grow naturally from the landscape. The mall is organized through a series of terraces and stepped volumes that respond directly to changes in elevation, creating multiple points of access and a dynamic spatial experience. The result is a commercial environment that feels grounded, legible, and human-centered, where movement through the building is intuitive and closely connected to the surrounding terrain.",
     concept:
-      "This residential complex is conceived as a response to increasing urban density, emphasizing efficient use of space while maintaining a high quality of living for residents. The building massing is organized to create clear transitions between public, semi-private, and private zones, ensuring privacy while encouraging social interaction. Residential units are designed with optimized layouts that prioritize natural ventilation, daylight penetration, and flexible living arrangements. Circulation cores are strategically positioned to reduce travel distances and enhance wayfinding. Material selection focuses on durability and low maintenance, combining clean façade treatments with subtle textural variation to give the building a strong yet refined identity.",
+      "The core concept of the project is to treat the slope as a design generator rather than a constraint. The natural terrain informs the massing, circulation, and spatial sequencing of the mall, resulting in an architecture that is inseparable from its site. Stepped volumes and terraced platforms allow the mall to operate on multiple levels simultaneously, enhancing accessibility and visual connectivity. Circulation paths follow the contours of the land, creating layered movement systems that offer varied spatial experiences while maintaining clarity and orientation. The building's form and elevation changes reinforce its relationship with the landscape, ensuring that the architecture feels embedded rather than imposed.",
     images: [
       dummy3,
       "/placeholder.svg",
@@ -189,6 +195,7 @@ export const projects: Project[] = [
     ],
   },
 
+  //7x
   {
     id: "community-civic-center",
     title: "Community Civic Engagement Center",
@@ -210,38 +217,18 @@ export const projects: Project[] = [
     ],
   },
 
-  {
-    id: "mixed-use-commercial-hub",
-    title: "Mixed-Use Commercial Hub",
-    type: "Commercial / Mixed-Use",
-    location: "Urban Commercial Corridor",
-    image: dummy2,
-    pdfUrl: eightx,
-    description:
-      "A mixed-use commercial development that integrates retail, office, and shared social spaces into a cohesive architectural framework.",
-    concept:
-      "This project explores the integration of multiple commercial functions within a single, flexible architectural system. Retail spaces are positioned at ground level to activate the street frontage, while upper floors accommodate office and shared work environments designed for adaptability. The building’s form is shaped by programmatic layering, with vertical zoning that allows independent operation of each use while maintaining a unified architectural identity.",
-    images: [
-      dummy2,
-      "/placeholder.svg",
-      "/placeholder.svg",
-      "/placeholder.svg",
-      "/placeholder.svg",
-      "/placeholder.svg",
-    ],
-  },
-
+  //9x
   {
     id: "multi-family-housing-development",
-    title: "Multi-Family Housing Development",
-    type: "Residential",
-    location: "Suburban Transition Zone",
+    title: "New 5-Plex Residential Development",
+    type: "Residential Building",
+    location: "Urban Development",
     image: dummy3,
     pdfUrl: ninex,
     description:
-      "A multi-family housing proposal focused on efficient unit layouts, shared amenities, and a strong architectural identity suitable for medium-density residential environments.",
+      "The project is a New 5-Plex Residential Development designed as a contemporary multi-family housing block organized vertically across four primary levels with a shared rooftop. Each unit is planned as a stacked townhouse, providing private vertical living while maintaining a compact footprint suitable for high-density urban conditions. The building accommodates five identical residential units, each beginning with a ground-level garage and entry foyer, followed by living and service spaces on the second level, private sleeping and study spaces on the third level, and access to an exclusive rooftop deck above. The repetition of unit layouts ensures construction efficiency while maintaining consistency in spatial quality across all dwellings. Circulation is clearly defined, with vertical movement handled internally within each unit through a dedicated stair, ensuring privacy and independence for residents. The façade composition balances solid wall planes with generous glazing to meet transparency requirements while allowing daylight penetration and visual connection to the street.",
     concept:
-      "The Multi-Family Housing Development is designed to bridge the scale between individual housing and high-density urban apartments. The project emphasizes repetition and modularity to achieve construction efficiency while introducing variation through façade articulation and balcony arrangements. Units are carefully planned to maximize usable space, daylight, and cross-ventilation.",
+      "The design concept is based on vertical privatization within a shared urban form. Instead of horizontal sprawl, each dwelling is stacked vertically, allowing the building to achieve higher density without sacrificing the spatial identity of individual homes. The project adopts a “private house within a collective block” approach. Each unit functions as a self-contained home with its own garage, internal circulation, and rooftop outdoor space, reinforcing a sense of ownership and individuality within a multi-family framework. Architecturally, the concept emphasizes clarity, repetition, and rhythm. The consistent unit module establishes order, while controlled variations in glazing and façade articulation prevent monotony. Transparency is strategically increased on lower levels to engage the street and gradually reduced upward to enhance privacy. The rooftop decks serve as elevated private outdoor spaces, compensating for limited ground-level open areas and reinforcing the vertical living concept. Overall, the project balances density, privacy, and contemporary urban living through a clear modular and vertical design strategy.",
     images: [
       dummy3,
       "/placeholder.svg",
@@ -252,17 +239,18 @@ export const projects: Project[] = [
     ],
   },
 
+  //10x
   {
     id: "contemporary-worship-and-community-center",
-    title: "Contemporary Worship & Community Center",
-    type: "Religious / Community",
-    location: "Urban Community District",
+    title: "Non-Residential Commercial Outlet",
+    type: "Non-Residential Commercial Outlet",
+    location: "Urban Corridor",
     image: dummy1,
     pdfUrl: tenx,
     description:
-      "A modern worship and community facility designed to support spiritual gatherings, social interaction, and administrative functions within a contemporary architectural expression.",
+      "The project is a non-residential commercial outlet designed as a linear, single-storey building accommodating multiple service-based units within a shared envelope. The development functions as a flexible commercial strip, with each unit organized around a clear sequence of public-facing reception, service zones, and support spaces such as kitchens, data rooms, and accessible restrooms. The building is planned to support high customer turnover, with direct access from the front façade, efficient internal circulation, and a drive-through component integrated into the site layout. Spatial planning prioritizes visibility, accessibility, and operational efficiency, ensuring each unit can function independently while maintaining cohesion within the overall structure. Accessibility standards are fully integrated, with compliant restrooms, clear egress routes, and barrier-free circulation throughout. The building’s footprint responds directly to the site geometry, setbacks, and vehicular movement, reinforcing its role as an active commercial frontage within an urban corridor.",
     concept:
-      "This project reinterprets traditional religious architecture through a contemporary lens, focusing on spatial clarity, symbolism, and community engagement. The main worship hall is conceived as a central gathering space with careful attention to acoustics, sightlines, and controlled natural lighting to enhance the spiritual experience. Supporting functions are arranged around this core, creating a clear hierarchy of sacred and auxiliary spaces.",
+      "The design concept is driven by functional modularity and commercial adaptability. The building is conceived as a repeatable unit system that allows multiple tenants to operate under a unified architectural identity while retaining internal flexibility for different service uses. The project adopts a “front-of-house / back-of-house” spatial logic. Public zones such as waiting and reception areas are positioned along the front façade to activate the street and enhance customer engagement, while service, utility, and technical spaces are consolidated toward the rear for operational efficiency. Architecturally, the concept emphasizes clarity, accessibility, and visibility. Large storefront openings establish transparency and commercial presence, while solid wall elements provide enclosure and privacy where required. The drive-through element is seamlessly integrated to support contemporary commercial behavior without disrupting pedestrian access. Overall, the design balances regulatory compliance, functional efficiency, and urban presence, resulting in a compact yet adaptable commercial building suited for high-use service environments.",
     images: [
       dummy1,
       "/placeholder.svg",
